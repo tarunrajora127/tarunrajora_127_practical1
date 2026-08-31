@@ -95,7 +95,7 @@ service_charge3=150
 service_charge4=250
 if(parking_fee==0 or parking_fee>0) and (base_fee>0):
     unit=int(input("enter the number of units consumed: "))
-    if unit>0 and unit<=10:
+    if unit>0 and unit<=100:
         bill=unit*3+service_charge1
     elif unit>100 and unit<=300:
         unit-=100
